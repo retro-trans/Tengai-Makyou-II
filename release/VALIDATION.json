@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "manifest_sha256": "fd0123530cd08b78eb8384fbe1a4052431affe1c55ccf33bb22a8c0b00c07cbd",
+  "manifest_sha256": "aa81ba28cbf2abf96ef3e30904098cef0feeddec70b5c4d70114c953099ab774",
   "patches": [
     {
-      "patch": "Tengai-Makyou-II-English-v0.8.6.xdelta",
+      "patch": "Tengai-Makyou-II-English-v0.8.7.xdelta",
       "roundtrip_verified": true,
-      "target_sha256": "05478cccc8a09ec692778a54167d42efe69c8d764066dd88dc2ee6ce9aa4c7a6"
+      "target_sha256": "a84514df0f5d10d9eb7e96373c0394ebd3d9d3c38bf60dd5d61e2f04f9658cb7"
     },
     {
-      "patch": "Tengai-Makyou-II-English-v0.8.5-to-v0.8.6.xdelta",
+      "patch": "Tengai-Makyou-II-English-v0.8.6-to-v0.8.7.xdelta",
       "roundtrip_verified": true,
-      "target_sha256": "05478cccc8a09ec692778a54167d42efe69c8d764066dd88dc2ee6ce9aa4c7a6"
+      "target_sha256": "a84514df0f5d10d9eb7e96373c0394ebd3d9d3c38bf60dd5d61e2f04f9658cb7"
     }
   ]
 }
