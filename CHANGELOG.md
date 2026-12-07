@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.8.7 — 2026-12-07
+
+- Translate the remaining Toyama parent dialogue and repair punctuation around colored item/place names. Restore 3,773 visible exclamation marks across 2,181 ordinary/dynamic messages, add missing spaces in 17 entries, and preserve authored pauses and controls.
+- Remove the obsolete party divider crossing Item rows while preserving item positions, owner/slot IDs and actions.
+- Correct Gokuraku/Kinu Storage labels and translate nine field-effect messages, including Hanamichi use and expiry. Preserve original Golden Bug breeding and inventory gameplay.
+- Translate both flower-mixing menus to Add Flowers / Choose Mix / Goodbye, retaining their native choice branches. Audit 23 Resurrection Pill entries, keep the full name together in both reported dialogues, and normalize Etchu across 22 dialogue entries plus its Province label.
+
+Hardware-sensitive changes and native verification limits are documented in docs/TESTING.md.
+
 ## 0.8.6 — 2026-11-27
 
 - Verify live Automatic from seven source versions and actual published Windows RVZ input/output.

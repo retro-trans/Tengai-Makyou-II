@@ -1,215 +1,312 @@
-# Testing and limitations — v0.8.6
+# Testing and limitations — v0.8.7
 
-Translation remains in progress; Japanese text and errors may remain. This release promotes the exact tested 0.8.6 gallery image and retains the preceding six-screen fixes. Silent native checks cover real constructors, selectors, native input, text queues, allocation/free guards and actual General Store entry/scrolling/Buy/Sell/funds/Exit/reopen. Earlier six-screen native evidence is retained; the final gallery increment was strictly reversed to its exact tested predecessor rather than rerunning every earlier suite. Gallery proofs use native glyph/highlight bounds and original thumbnail pixels with schematic panels; they are not Dolphin screenshots. Movie dispatch IDs were checked with a modeled player endpoint, not video playback.
+The dated test-stage notes below preserve their original build identities and
+publication status. References there to an unpublished test or public 0.8.6
+describe that earlier test stage. Release 0.8.7 promotes the exact final flowers
+image without changing game bytes; current installation evidence appears at
+the end of this document.
 
-Hardware-sensitive changes since public v0.8.5 include PPC branches/call redirects, display pointers and private line records, selector geometry, native battle clear, proportional heading placement and arena loads. Incorrect pointers, ownership, bounds or register/font-state restoration could crash a real GameCube. The DOL grows 6,108 bytes into verified zero disc padding; private reservation grows 8,192 bytes to 0x80390000, leaving 3,032 bytes unused and 1,032,032 scene bytes. The alternate Scroll constructor changes allocation demand; gallery backing remains 223,488 bytes. Strict inverse/native ABI/heap/free/fallback tests pass, but complete concurrent scene heaps, fragmentation, timing and natural transitions remain unverified. Font, MAP, movies, audio, save formats and unrelated disc bytes/offsets are unchanged.
+Translation remains in progress; Japanese text and errors may remain. This release promotes the exact tested 0.8.7 flowers image, retaining its preceding Toyama/dialogue/Item and Gokuraku/field-effect revisions. The final silent native suite covers both flower-choice constructors and all Confirm/Back branches, 23 compound-name entries plus 22 glossary entries, all 20 changed CNS rooms, 31 dynamic-room bindings and 87 unchanged typed payloads, seven retained scene-choice variants, reused field-effect windows and actual General Store entry/scrolling/Buy/Sell/funds/Exit/reopen. Three final normal-font glyph layout groups were inspected. Earlier 0.8.7 native and language-review evidence is retained; those earlier suites were not all rerun for the final menu increment. Schematic native glyph panels are not Dolphin screenshots; final GPU scissors/highlights and natural NPC/recipe completion were not tested.
 
-No new Dolphin playthrough, natural NPC/gallery access, actual video playback, physical GameCube test or memory-card write/restart/reload test was performed. Native and patch-installation passes do not constitute real-hardware validation. Normal-resolution Balsamiq Sans is retained; HD testing remains deferred.
+Hardware-sensitive changes since public v0.8.6 include PPC call/branch and display-pointer changes, native constructor/parser veneers, the shared Item-divider drawing call, extended choice table/matcher/GPU scope, English pools/caller operands, CNS streams/cached MAP headers and FST sizes, copied dynamic payloads and integrity metadata. Incorrect ABI, ownership, pointers, controls or descriptors could crash or misrender on a real GameCube. The DOL grows 2,784 bytes within the existing private reservation; arena 0x80390000 and scene heap 1,032,032 bytes remain unchanged, with 248 private bytes left. Affected field-effect windows grow from 23x3 to 64x3 backing, adding 2,952 live bytes per context. Decoded room growth totals 8,352 bytes despite the compressed MAP shrinking 3,456 bytes. DOL tail growth uses checked zero disc padding; the final MAP increment uses an exact identified unused public MAP tail within its former allocation. Disc file offsets remain unchanged. Strict inverse, native CNS/ABI/bounds/heap/free/source-control and selector tests pass, but concurrent scene peaks, fragmentation, DVD/cache timing and real-hardware capacity remain unverified.
 
-## Historical local test evidence
+No new Dolphin playthrough, natural NPC/recipe/expiry traversal, physical GameCube test or memory-card write/restart/reload test was performed. Native and patch-installation passes do not constitute real-hardware validation. Original Golden Bug consumption/breeding, recipe logic, save formats, font, movies and audio assets are preserved. Normal-resolution Balsamiq Sans is retained; HD testing remains deferred. Historical transition/save/Store regression evidence and limits remain applicable.
 
-The following 2026-11-21 snapshots describe the exact tested game bytes. Their local-test packaging/version status is historical; current release installation results are recorded separately below.
-
-## Six-screen message and menu fixes
+## Toyama dialogue, punctuation and Item layout
 
 
-Base: exact public0.8.5, SHA-256 eea819dee7e887c78e44eb2439d903b79f1764c5cdc93efce2ed2c9b7cbec3eb.
-VERSION/GitHub remain public0.8.5. This is unpublished0.8.6 work.
+Base: exact public0.8.6, SHA-256 05478cccc8a09ec692778a54167d42efe69c8d764066dd88dc2ee6ce9aa4c7a6.
+VERSION and GitHub remain public0.8.6. This is unpublished0.8.7 work.
 
-Installed fixes and category coverage
-1. Translate the other copied handover heading and suppress the divider that
-   crosses item rows. The old fix covered constructor0x80063b88/category5;
-   the reported constructor0x80060b90/category4 used a second copied literal.
-   Check both categories, all125 item highlights each, all four actor IDs,
-   full/sparse parties, native scrolling, Confirm/Back and cleanup. Inventory,
-   funds and chosen item/slot results compare exactly with public0.8.5.
-2. Translate the main Settings Default question: Restore the default controls?
-   This is separate from the Custom controller diagrams. All four initial
-   presets pass native Yes/No/Back comparisons; Custom Back paths also pass.
-3. Face choices: Front / Profile. Execute MAP049 room03's actual packed
-   opcode1D constructor and both original row branches plus Back.
-4. Rude-shop choices: Endure / Run Away / Attack. Audit all six identical
-   source lists and execute every row/Back through the actual constructor.
-   Include both bare Attack and the hidden524 glyph variant. Original source
-   scripts, row IDs, branch targets and VM results remain exact.
-5. Translate the separate direct remaining-enemies sprintf producer and clear
-   the previous battle packets through native cleanup before drawing it.
-   The existing translated formatter739 remains covered. Counts0/1 retain
-   native behavior;2,9,10,99,100,999,65535 retain count/timer/state bytes and
-   display only Remaining: integer, with no prior-line or second-line residue.
-6. Extend canonical full English Scroll names/two-column geometry to the
-   event redraw and alternate initializer omitted from the earlier range.
-   Check all69 names/descriptions, capacities14/14/7/21, odd padding cells,
-   native navigation, Confirm/Back, all seven NPC heading variants and cleanup.
-   Suppress irrelevant event MP cost/eligibility/ownership overlays. Position
-   complete headings explicitly using actual proportional24px glyph advances.
+Installed changes and review
+Reports1/2 are pages of one parent message. Install the complete English and its
+same-NPC continuation. Review80 source/English rows in indices2400..2479, including
+child and lord state variants. Damemaru is a qualified source-derived project
+spelling, not a claim of official Latin spelling. The name joke, dangerous games,
+and dinner warning remain. Preserve source controls, speakers and voice parameters.
 
-Why previous scans/checks missed these
-Copied stack literals, packed scene choice lists, a direct sprintf battle
-producer, the main Settings confirmation and alternate Scroll constructors
-fall outside the ordinary dialogue pointer path. Previous handover checks
-covered only category5. This build records producer/constructor coverage, not
-only catalogue presence. Accuracy, editorial and final proofreading reviews
-are retained with category coverage. Existing approved69 Scroll names reused.
+Reports3/4: keep question/comma punctuation attached across color/ruby changes.
+Audit all9641 ordinary+87 dynamic installed rows. Six generated punctuation wraps
+are repaired; future compile and reflow also preserve words across formatting and
+pause/speed controls. Preserve intentional blank pages and standalone thinking
+ellipses. Report5 accurately anticipates rescue after accepting the request;
+it does not say rescue already happened. Restore its missing English punctuation.
+
+The missing exclamation was a category-wide English payload problem: source word
+524 intentionally uses a hidden decorative composite glyph. Preserve its blank
+font cell97 and global renderer policy; normalize visible English uses to the
+ordinary single exclamation. After the focused repairs, normalize3754 marks in
+2169 ordinary rows and19 in12 dynamic rows. Add22 reviewed spaces in17 ordinary
+rows, including one across a delayed control. Preserve the unrelated opaque voice
+parameter524 in MAP-024-00-000bc5. Explicit English double marks remain as authored.
+The source, accuracy/editorial/proofreading review and spacing addendum are in
+work/translation/en/dialogue/exclamation-0.8.7-REVIEWED.json.
+
+Report6: remove the obsolete decorative party divider at shared Item producer
+0x800bbb64. Its row calculation crosses a real English item row. Preserve actual
+item/owner selectors, IDs, actions, name positions, header allocations/capacities,
+and Scroll's separate divider.
 
 Verification
-Eight native case families pass under the exact final DOL hash. They use real
-constructors/allocations and native callbacks with seeded state, not prebuilt
-larger headers. General Store actual entry, highlights/scrolling, Buy/Sell,
-funds, Back/Exit and reopen pass. Complete-row negative/prefix/other-header
-guards and native Yes/No input pass. Six normal-font native glyph-queue proofs
-were inspected. They use schematic panels and omit backgrounds/highlights;
-they are not Dolphin screenshots. Sound/GPU services and fades are modeled.
-All tests are silent. No actual emulator test was run, so no audio played.
+All15 focused repairs pass native slow/fast packed parsing, real Update/Confirm
+page advances, complete glyph/control/audio checks and text bounds. Pill? and
+Castle, remain together. The lord says Oh! Now the province / is sure to be saved!
+All2169 additional ordinary rows pass native fast parsing; spacing, prefix and
+periodic sample rows also pass typewriter checks. All17 spacing rows pass native
+page transitions with external audio services silently modeled. Twelve dynamic
+rows pass all four loader routes with native numeric or Scroll setters, complete
+parses, borrow/return phases and cleanup. Numeric tests supply four boundary/value
+pairs; Scroll tests cover all69 names in slow/fast modes. These are seeded inputs,
+not natural event/stat initialization.
 
-Rejected development candidates are preserved in work/build/0.8.6/screens,
-screens-final and screens-checked with their native evidence. The source-alias
-audit exposed Attack's extra glyph. Scope guards reject wrapped prefixes and
-unrelated calls. Visual QA exposed an off-screen39-character Scroll heading;
-the final screens-ready candidate positions all seven complete headings inside
-the original frame. Do not use earlier0.8.6 candidate DOLs or proofs for builds.
+All rebuilt streams independently decode structurally. The seven original rooms
+plus representative maximum decoded/growth/tail rooms pass actual native CNS;
+the largest codec fixture heap is2MiB because the unchanged public room0/0 is
+1063712 bytes and exceeds the old1MiB fixture. Instruction quota also scales.
+This proves codec bytes, not real scene capacity. Strict source
+inverse, ordinary callers, unchanged streams, all31 dynamic bindings and87 copied
+payloads/return phases pass. No unwanted generated punctuation orphans remain;
+authored thinking pauses are preserved.
 
-Hardware-sensitive changes and limits
-52 display/geometry rewrites include PPC branches/call redirects,
-seven heading display pointers, row-table/selector adapters, native battle clear,
-proportional heading placement, private marker tables and two arena loads.
-Incorrect pointers, branches, ownership cleanup, row counts, bounds or register
-restoration could crash a real GameCube. Strict inverse, full native ABI,
-allocation guards/cleanup, semantic result comparisons and scoped fallback
-checks pass. Native/harness passes do not constitute real-hardware validation.
+The final Item reported mode1 pair passes with exact glyphs/positions and no bar.
+The earlier candidate's unchanged Item code retains42 mode/roster cases, both event
+constructors Confirm/Back and all125 highlights; those42 were not repeated with
+final data-only changes. Actual General Store entry, long highlights/scrolling,
+Buy/Sell, funds, Back/Exit and reopen pass with final DOL bytes.
 
-The final DOL grows3520 bytes into verified zero disc padding.
-Private reservation grows4096 bytes to
-0x8038f000; remaining private slack1524.
-Scene space falls from1040224 to1036128 bytes. The alternate Scroll
-initializer now allocates established28-column backing with two-column row
-counts. This changes its real allocation demand; actual constructor/guard/free
-checks pass, but complete scene heaps/timing on hardware remain unvalidated.
-No MAP/decoded-room growth, font rebuild, HD font, movie or audio-asset change.
-Every unrelated disc byte and all offsets remain exact. Undoing52 rewrites and
-the append reproduces the exact public0.8.5 DOL.
-
-No natural NPC access/playthrough, Dolphin playback, physical GameCube, timing,
-card write/restart/reload or full-game memory validation occurred. Retain the
-historical HD/store regressions and physical-hardware caveat. Cold boot this
-image and load an in-game save; emulator states can restore old code/text.
-
-Packaging
-Original Japanese and exact public0.8.5 upgrade patches independently decode to
-the same complete1,459,978,240-byte ISO. Published Retro Trans Tools0.5.23's real
-Apply xdelta path passes both, preserves source images and hashes final output.
-Automatic catalog/RVZ/live Windows GUI were not retested for this local build.
-The public0.8.5 release assets stay immutable. Keep only this latest full test
-ISO; public0.8.5 remains restorable from its verified original-source patch.
-
-ISO: work/output/Tengai-Makyou-II-English-v0.8.6-test.iso
-SHA-256: 845f436f1c27c9d454d1cedb968dc66f1e1061edffca700a81b3c41b4e52a51f
-Build plan: work/build/0.8.6/screens-ready/plan.json
-Native: work/analysis/screens-native-0.8.6.json
-Category audit: work/analysis/screens-ready-coverage-0.8.6.json
-Proofs: work/analysis/screens-ready-proofs-0.8.6.json
-Patch application: work/analysis/screens-tools-0.8.6.json
-
-## Movie gallery translation and selector
-
-
-Installed changes
-Translate the Japanese gallery heading as Tengai Movie Gallery. The original page13
-logo is an image in font bank entry2, outside the plain-text catalogue. Replace
-its dedicated draw call with English text from the existing normal Balsamiq
-atlas at30px. Keep the original logo source texture, font assets, palettes,
-all other bank pages, fade alpha, depth and restored global font dimensions.
-No bitmap/HD font rebuild or texture allocation is introduced.
-
-Fix the real gallery selector factory: the vertical movement pitch was22px,
-while each logical title used three22px rows and the highlight height was66px.
-Row1 highlight started at166px but its text started at210px. Set the scoped
-gallery pitch to66px, matching the native block/scroll pitch and highlight.
-Other native selectors retain their original fallback. Reflow all97 complete
-English titles against current Balsamiq advances, inside264px and31 characters
-per line. Preserve full words and source spacing; normalize fullwidth digits,
-spaces and Japanese quotation brackets to standard English forms. Retain the
-source female-symbol ornament.54 complete title strings normalize;11 titles
-occupy two lines and none need more than two, within three-row logical cells.
-Movie IDs, unlock keys, opaque halfwords, order and original thumbnail pixels
-remain exact. This is a layout/punctuation audit of existing approved movie
-titles, not a new scene-meaning retranslation. Accuracy/editorial/proofreading
-stages are recorded with the98-row UI review.
-
-Verification
-Run actual native gallery constructors and allocations, then original selector
-input, GPU highlight, text queues, paging, thumbnail getter and movie-dispatch
-decisions. Test all97 rows with all unlocked, all locked and a nonuniform real
-native bitfield. Per mode:192 top/row highlight positions,194 Up/Down positions,
-384 Left/Right page decisions and97 thumbnail/Confirm cases. Totals:576 highlight
-positions,582 Up/Down positions,1152 pages and291 dispatch cases. Each selected
-title lies completely inside its highlight after scrolling. Check both ends,
-the last row, locked refusal, original IDs and native Cancel/Start recheck.
-Native allocate/free balances, restored heap headers and outer guards pass.
-The native archive fixture has103 entries, derived from the true maximum ID102;
-an initial100-entry diagnostic failed at row32/ID102 and was corrected. No game
-binding was changed to accommodate the fixture.
-
-Execute the actual shared background/heading callback at alpha0,64,255. All
-complete English glyphs fit the original288x48 title region; font dimensions,
-native alpha/depth and nonvolatile ABI are preserved. Unknown page/bank calls
-take the original textured renderer. General Store actual entry/highlights/
-scrolling/Buy/Sell/funds/Exit and reopen pass. All testing was silent.
-
-Three layouts were inspected: the reported Takayama title, the longest title
-and the final ending. Proofs show native glyphs/highlight bounds and unchanged
-actual source thumbnails. Panels/footer and decorative highlight corners are
-schematic, not Dolphin screenshots. The movie player and image decoder/final
-GPU services are modeled; actual IDs and source pixels are checked. Full video
-playback, natural memory-card access and natural gallery access remain untested.
+Six final layout groups were inspected using native glyph positions/colors and
+the unchanged normal Balsamiq atlas. Panels are schematic, not emulator captures;
+backgrounds/highlights/final GPU scissors are omitted. Earlier candidate evidence
+is preserved. Its old wrap helper is pinned through an explicit frozen-source
+mapping; final inputs pin the current helper. All tests are silent.
+No new Dolphin playback, natural NPC/full-inventory chest traversal, physical
+GameCube, actual card write/restart/reload or full-game memory/timing test occurred.
 
 Hardware-sensitive risk and limits
-198 rewrites:97 native title pointers,97 private line records,
-one selector-pitch immediate, one gallery-logo call and two arena loads.
-Bad pointers/branches, selector geometry or font-state restoration could break
-menus on hardware. Strict inverse, original non-title record-word comparisons,
-real constructors, native input/queue/ABI/heap/free guards and unknown-bank/page
-fallbacks pass. Native passes do not constitute physical GameCube validation.
+One PPC drawing call becomes NOP at the Item divider. A bad site or unexpected
+side effect could break menus; native ABI/heap/free/selector/inventory/funds guards
+and strict inverse pass. Other executable instructions remain public0.8.6.
+Dynamic English payload copies and room integrity metadata also change in DOL;
+all return phases and complete payloads are verified. DOL/font sizes and private
+reservation remain unchanged; scene bytes1032032, private slack
+3032 bytes.
 
-The DOL grows2588 bytes into verified zero disc padding. Private
-reservation grows4096 bytes to0x80390000,
-with3032 bytes unused. Scene space falls from1036128
-to1032032 bytes. This gallery update adds4096 reserved bytes relative
-to the preceding0.8.6 test,8192 cumulatively relative to public0.8.5. Existing
-32x291 gallery backing remains223488 bytes; no constructor backing growth.
-The native OS-heap fixture uses the new scene-byte limit, but does not model
-every concurrently loaded game resource. No natural heap timing/whole-scene
-or console validation is claimed. Original font/MAP/movie/audio assets and
-every unrelated disc byte/offset remain exact.
+English pools/caller operands, CNS streams/cached MAP headers and FST size change.
+Incorrect pointers/metadata could break text/DVD loads or allocations. Total
+decoded room growth since public0.8.6 is8352 bytes:3776 focused dialogue bytes
+plus4576 spacing-relocation bytes. Compressed MAP is3776 bytes smaller than public.
+All disc offsets remain exact. Room demand still increases despite zero static
+reservation growth; fixtures do not model concurrent resources, fragmentation,
+DVD timing/alignment or hardware peaks. No physical-hardware validation is claimed.
+Preserve historical HD transition/card/store regressions. Movies, audio, save
+formats and unrelated archive/ISO assets remain exact.
 
-Existing six-screen fixes are retained. Reversing these198 gallery rewrites
-and the appended section returns the exact prior tested DOL; complete earlier
-six-screen test suites were not rerun. Keep their evidence and all historical
-HD/store regressions. No Dolphin, physical hardware, card write/restart/reload
-or full-game validation occurred. Cold boot the updated ISO and load an in-game
-save; emulator states may restore old strings/code.
+Packaging
+Original Japanese and exact public0.8.6 patches independently decode to the same
+complete test ISO. Retro Trans Tools0.5.24 Apply passes both and preserves inputs.
+No live Automatic/RVZ publication test is claimed. Keep only latest full ISO and
+nine older source-patch restorations; published assets remain immutable.
+Cold boot and load an in-game save; old emulator states may restore old code/text.
 
-Packaging and version
-Original Japanese, exact public0.8.5 and previous six-screen0.8.6 test patches
-independently decode to the same complete ISO. Published Retro Trans Tools
-0.5.23 Apply xdelta passes all three and preserves input images. Automatic/RVZ
-were not retested for this local update. VERSION/GitHub remain public0.8.5;
-this remains unpublished0.8.6. The previous full test is archived as its exact
-original-source patch, within the ten-revision policy; public assets immutable.
+ISO: work/output/Tengai-Makyou-II-English-v0.8.7-test.iso
+SHA-256: ef91c4a5f4f0ab44493cc566572fdcd5db0565e99a3ff6aa0d52a465d9430dea
+Native: work/analysis/reports-final-native-0.8.7.json
+Coverage: work/analysis/reports-coverage-0.8.7.json
+Proofs: work/analysis/reports-final-proofs-0.8.7.json
+Patch verification: work/analysis/reports-tools-0.8.7.json
 
-ISO: work/output/Tengai-Makyou-II-English-v0.8.6-gallery-test.iso
-SHA-256: 05478cccc8a09ec692778a54167d42efe69c8d764066dd88dc2ee6ce9aa4c7a6
-Native: work/analysis/gallery-native-0.8.6.json
-Coverage: work/analysis/gallery-coverage-0.8.6.json
-Proof: work/analysis/gallery-proofs-0.8.6.json
-Patch verification: work/analysis/gallery-tools-0.8.6.json
+## Storage and field effects
+
+
+Base: exact previously delivered0.8.7 reports test, SHA-256
+ef91c4a5f4f0ab44493cc566572fdcd5db0565e99a3ff6aa0d52a465d9430dea. Public VERSION/GitHub remain0.8.6.
+
+Report1: Golden Bugs
+Golden Bug Egg is native item82; Golden Bug is83. Original gameplay code
+800c6eec..800c70e0 is unchanged. It consumes eligible carried items, marks one128,
+then replaces128 with83. Original and final native windows produce identical
+8-cycle sequences from one bug+eight consumables to nine bugs. Mixed Gokuraku
+bag names and selected native item/slot/owner IDs remain correct. No gameplay,
+inventory format or player save repair is installed. Items already eaten in a
+save are not recovered. Native time/RNG state was seeded; not a natural elapsed
+world-update test. Corroboration: https://tengai2.fs-create.net/money_plan
+
+Report2: Storage
+Private table8038422c incorrectly mapped ID2=Kinu, ID3=Gokuraku. Swap only those
+8 pointer bytes. Native IDs0/1/2/3 are Manjimaru/Kabuki/Gokuraku/Kinu. All seven
+private four-name vectors now match. Real Storage entry/callback Gear/Items/
+Scrolls for all four owners, old/new headers, unchanged inventory/funds and
+Back/cleanup pass. Gokuraku displays his own name; Kinu retains her proper label.
+
+Reports3/4 and related-message audit
+Install nine complete English messages: six party-effect expiries plus three
+weak/strong enemy-presence variants. Hanamichi use: The enemy presence has
+weakened! Expiry: Manjimaru and company's Hanamichi effect wore off!
+Both shared strength slots and the native Scroll constant-pool load are covered.
+Retain three already-English related item action/expiry paths, kinds45/46/56.
+Accuracy/editorial/proofreading review examined40 sources. Native generic0301
+expiry names Cat/Shadow/Night/Ash Elixir through the existing357-name resolver;
+all four were checked. The four effect classes are randomized, not province
+specific. Preserve all controls, sound parameters and0303 singular/plural suffix.
+Original Japanese source strings remain intact. See both reviewed overlays in
+work/translation/en/ui/field-effects*-0.8.7-REVIEWED.json.
+
+Verification
+72 native fresh-constructor cases: nine templates, singular/plural, immediate/
+fast/slow reveal, all four generic elixir referents. Eighteen reused23x3 cases
+resize64x3 once before English parsing, with clear/free guards. Both real expiry
+queue branches execute across nine effect/item selectors (18 cases), preserving
+native getter globals/reset and correct queued pointer. Scroll load80057400
+executes. Mixed Gokuraku inventory renders nine correct names and native
+selectors/owner/slot/IDs across sparse0+2, Gokuraku alone and all-four rosters;
+source bytes, money and cleanup pass. Original Golden Bug breeding is preserved.
+Storage12 owner/category pairs each compare old/new native behavior. General
+Store real entry, long highlights/scrolling, Buy/Sell, funds, Back/Exit and reopen
+pass. Previous Pill? and blank-dialogue-page regressions pass. All11 native
+families are retained. Source dispatches/copies for the3 prior item paths are
+byte exact; no claim they were all naturally reached in this test.
+Four final normal-Balsamiq native glyph layout groups were inspected. Frames are
+schematic, without natural backgrounds/highlights/final GPU scissors; not new
+emulator screenshots. All tests are silent. No new Dolphin playthrough, natural
+NPC/expiry traversal, actual memory-card write/restart/reload or physical GameCube
+validation occurred.
+
+Hardware-sensitive changes and limits
+DOL grows1140 bytes inside the current reserved private section. Strings and
+native pointer/constructor/parameter/parser veneers are installed. Wrong ABI,
+scope or pointers could break text; strict inverse, exact source controls,
+actual constructors/queues, native ABI/bounds/heap/free and regressions pass.
+Storage changes only8 display-pointer bytes. Newly English effect windows use
+64x3/4608-byte backing instead of23x3/1656:2952 additional live bytes per affected
+context. Reused windows resize/clear once before parsing. Static reservation,
+arena and scene heap sizes remain unchanged; private slack1892,
+scene bytes1032032. Fixtures do not prove concurrent peaks,
+fragmentation, timing or hardware capacity. No hardware validation is claimed.
+MAP/cached header/font/movies/audio/save format and Golden Bug gameplay code
+are unchanged from the prior0.8.7 test. Prior decoded room growth8352 since
+public0.8.6 remains; this revision adds no room growth. Preserve historical HD
+transition/save/Store evidence. DOL tail growth uses verified zero disc padding;
+all file offsets stay exact.
+
+Packaging and records
+Original-Japanese, public0.8.6 and prior0.8.7-test patches decode to one complete
+ISO and pass Retro Trans Tools0.5.24 Apply, preserving inputs. No live Automatic/
+RVZ publication test is claimed. Retain latest full ISO and nine older source
+restorations, including exact prior0.8.7 reports mapping. Public assets immutable.
+Cold boot and load an in-game save; old emulator states can restore old code.
+Automatic approval review blocked cleanup of one abandoned task temporary folder;
+that folder was left in place. This does not affect the verified deliverables.
+
+ISO: work/output/Tengai-Makyou-II-English-v0.8.7-gokuraku-test.iso
+SHA-256: 130e5cf642b91a2ff188395aac700c03777ca024187085a4d45ac7c4c0d376f9
+Native: work/analysis/gokuraku-native-0.8.7.json
+Coverage: work/analysis/gokuraku-coverage-0.8.7.json
+Proofs: work/analysis/gokuraku-proofs-0.8.7.json
+Retro Trans Tools: work/analysis/gokuraku-public-tools-0.8.7.json
+
+## Flower menus and compound-name layout
+
+
+Base: exact previously delivered0.8.7 Gokuraku test
+work/output/Tengai-Makyou-II-English-v0.8.7-gokuraku-test.iso
+SHA-256 130e5cf642b91a2ff188395aac700c03777ca024187085a4d45ac7c4c0d376f9
+Public VERSION and published GitHub assets remain0.8.6. This is a local test.
+
+Reported fixes and family audit
+Both Sanjo apothecary packed menus now read Add Flowers / Choose Mix / Goodbye.
+Commands0x1e2/0x249 reference original menu strings0x106b/0x109a. All row IDs,
+branch data and original source scripts remain exact. Native frame144x120,
+4x3 backing and three selector rows remain unchanged. Normal16px Balsamiq
+labels measure79/76/59 within96 inner pixels. No new menu backing allocation.
+Registration records a flower kind. Choose Mix selects ingredients; it does
+not promise a correct recipe. Three-of-five recipe uncertainty and the
+reckless every-batch dosing joke are retained. Accuracy/editorial/accuracy
+recheck/proofreading examined80/80 adjacent rows5040..5119. The two optional
+equivalent rewrites and five repeated-message layout alternatives were not
+installed: current wording was accurate. Full visible text and nonlayout
+controls remain exact. All five established flower names were checked.
+
+Audit all23 ordinary dialogue entries containing Resurrection Pill. Only
+MAP-087-01-000e08 and MAP-087-01-001030 need changed generated layout. The
+compound stays together, including inline color and closing punctuation;
+source-authored breaks/pauses/control operands remain intact. The reported
+pages now retain the complete Pill name without an extra short line. Native
+complete Update/Confirm pages have no blank acknowledgement. The phrase
+helper is local; old global compiler/evidence files remain unchanged. Future
+reflow of marked keep_phrases records must use phrase_wrap_087.reflow_phrase.
+
+The name pass found Ecchu in22 active ordinary FIELD entries and one private
+English Province label,802d8cd6. Replace with the established project Etchu.
+All22 installed packed entries preserve IDs/control/layout and byte count;
+no typed entry contains Ecchu. Private ASCII spelling changes one letter
+inside the existing label, no new pointer/backing. Glossary includes an
+agents' do-not-touch rule. Historical source catalogue and evidence remain
+frozen; active installed metadata and the overlay contain the corrections.
+Use work/build/0.8.7/flowers/current-plan.json and work/translation/en/dialogue/flowers-0.8.7-INSTALLED.json for later builds.
+
+Verification
+Two actual native scene-choice constructors, each three Confirm rows and Back,
+produce exactly the original complete VM branch/source state. All labels
+render inside the original frame at16px. The actual glyph submission path
+was executed; final GPU scissors/highlights and natural NPC access were not.
+All seven existing scene-choice variants (Front/Profile and rude-shop
+Endure/Run Away/Attack) retain native branch state, labels and bounds.
+All23 compound rows plus22 glossary rows run in fast/slow parser modes with
+full glyph/audio/voice/control/guard checks. Complete Update/Confirm pages
+render inside their native dialogue frame. Native CNS decoder reproduces
+every changed room exactly. All unrelated chunks/streams and caller operands
+are exact; unchanged87 typed payloads and refreshed31 bindings/FNV pass.
+Strict inverse recovers the previous DOL and all changed decoded rooms.
+Retained Pill? and blank-page examples, reused field effects and General
+Store real entry, long highlights/scrolling, Buy/Sell confirmations, funds,
+Back/Exit and reopen pass. Nine native families pass. All tests are silent.
+Three normal-font glyph layout groups were visually inspected; these are
+schematic panels with the real unchanged atlas, not emulator screenshots.
+No new Dolphin playthrough, natural NPC/recipe completion, memory-card
+write/restart/reload or physical GameCube validation occurred.
+
+Hardware-sensitive changes and limits
+DOL grows1644 bytes in the already reserved private region. The choice table
+extends6 to9 records, preserving all original6 records. Matcher/GPU count and
+table pointers plus the scope veneer are patched. The new scope admits only
+native scene-choice caller8006a0e4 with4x3 backing; other existing scopes
+delegate through a copy of the old veneer. Incorrect ABI, marker/table or
+scope could break menu rendering: native source constructors, all branches,
+GPU glyph submissions, retained variants and inverse checks pass. No new
+arena reservation, static buffers or menu live backing are added. Remaining
+private slack is248 bytes; scene heap remains
+1032032 bytes. Cumulative DOL growth since public0.8.6 is2784 bytes.
+Earlier field-effect live backing growth2952 and earlier decoded-room growth
+8352 remain inherited; this revision adds zero decoded bytes to every room.
+The changed English pool text is shorter or same length inside existing
+relocated English allocations. CNS streams/MAP cached descriptors and typed
+integrity metadata change, plus the disc FST MAP size. Wrong compression or
+descriptors could break scenes; native CNS and binding checks pass. MAP
+grows320 compressed bytes inside its former public0.8.6 allocation. The
+nonzero gap is an exact byte/hash match to the unused tail of that older MAP
+asset after the previous shrink; it is not another live file. DOL growth
+uses verified zero padding. All file offsets and allocation bounds pass.
+These fixtures do not establish hardware cache/timing, concurrent heap
+peaks, fragmentation, DVD timings or capacity. No hardware pass is claimed.
+Font, movies, audio assets, save format, recipe/flower gameplay, Golden Bug
+mechanic and previous Storage/field-effect fixes remain preserved. Historical
+HD transition/save/Store evidence and limits remain applicable.
+
+Packaging
+Original-Japanese, public0.8.6 and previous0.8.7 Gokuraku xdelta routes all
+decode to the complete same ISO and pass Retro Trans Tools0.5.24 Apply while
+preserving source files. No live Automatic/RVZ publication test is claimed.
+Latest full ISO plus nine older original-source restoration patches remain.
+Previous Gokuraku exact source mapping is retained; public assets immutable.
+Cold boot and load an in-game save; an old emulator state can restore old code.
+
+ISO: work/output/Tengai-Makyou-II-English-v0.8.7-flowers-test.iso
+SHA-256: a84514df0f5d10d9eb7e96373c0394ebd3d9d3c38bf60dd5d61e2f04f9658cb7
+Native: work/analysis/flowers-native-0.8.7.json
+Coverage: work/analysis/flowers-coverage-0.8.7.json
+Proofs: work/analysis/flowers-proofs-0.8.7.json
+Retro Trans Tools: work/analysis/flowers-public-tools-0.8.7.json
 
 ## Inherited release evidence
 
-Earlier tests and remaining limitations are retained in [v0.8.5 testing notes](https://github.com/retro-trans/Tengai-Makyou-II/blob/v0.8.5/docs/TESTING.md). Historical evidence is not a new playthrough or hardware validation.
-
-## Live public installation verification — 2026-11-27
-
-Live **Retro Trans Tools 0.5.24 Automatic** passed from the Japanese original and all six earlier public English versions, **v0.8.0 through v0.8.5**. Fresh catalog and patch downloads produced the exact v0.8.6 ISO, recognized it as current, preserved inputs and rejected overwriting existing files. Latest, explicit version and Next version only routes were checked. [Automatic evidence](https://github.com/retro-trans/Tengai-Makyou-II/blob/main/docs/AUTOMATIC-0.8.6.json).
-
-The published **Windows v0.5.24 app** passed original **RVZ → Automatic → RVZ** with a fresh patch cache and live downloads. Independent extraction reproduced the complete v0.8.6 ISO hash. Installation was verified; game playback and physical hardware were not exercised. [RVZ evidence](https://github.com/retro-trans/Tengai-Makyou-II/blob/main/docs/RVZ-0.8.6.json) · [Catalog refresh](https://github.com/retro-trans/retro-trans-tools/actions/runs/45932752255).
+Earlier tests and remaining limitations are retained in [v0.8.6 testing notes](https://github.com/retro-trans/Tengai-Makyou-II/blob/v0.8.6/docs/TESTING.md). Historical evidence is not a new playthrough or hardware validation.

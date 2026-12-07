@@ -1,5 +1,5 @@
 {
-  "version": "0.8.6",
+  "version": "0.8.7",
   "game_bytes_changed_for_release": false,
   "source": {
     "bytes": 1459978240,
@@ -9,28 +9,29 @@
   },
   "target": {
     "bytes": 1459978240,
-    "sha256": "05478cccc8a09ec692778a54167d42efe69c8d764066dd88dc2ee6ce9aa4c7a6"
+    "sha256": "a84514df0f5d10d9eb7e96373c0394ebd3d9d3c38bf60dd5d61e2f04f9658cb7"
   },
   "upgrade_source": {
-    "version": "0.8.5",
+    "version": "0.8.6",
     "bytes": 1459978240,
-    "sha256": "eea819dee7e887c78e44eb2439d903b79f1764c5cdc93efce2ed2c9b7cbec3eb"
+    "sha256": "05478cccc8a09ec692778a54167d42efe69c8d764066dd88dc2ee6ce9aa4c7a6"
   },
-  "DOL_sha256": "90133138ecab4409506a7153661af67eb60b1657bf87caf6536adde5b8a62d57",
-  "MAP_sha256": "40b43cba715f7330e8f42852bc9f059a46654be61535a7fde00090fa0efb0f52",
-  "tested_revision": "0.8.6-gallery",
-  "tested_build_plan": "work/build/0.8.6/gallery/current-plan.json",
+  "DOL_sha256": "c1bdaeb8d3903c9aa801177a477c5f258a11d89596bf8d4f27117785774280c0",
+  "MAP_sha256": "b30522624bb2bf4c4ba8ed054c17fae2333a9331e85e36a768f211ad96fe91b0",
+  "tested_revision": "0.8.7-flowers",
+  "tested_build_plan": "work/build/0.8.7/flowers/current-plan.json",
   "historical_evidence": {
-    "work/analysis/tested-gallery-0.8.6.json": "b96654bc20a020984a90978e77a9ed2d14fef3d0a2facbbb7d861cec3cc39ac6",
-    "work/analysis/gallery-native-0.8.6.json": "af94760b730382f4b70c19b9a71732870e0b83a6fec3a360c5721684d182a7ad",
-    "work/analysis/gallery-coverage-0.8.6.json": "735ae471847eb0da023cb7280cea94000ea160909c4b6dd18786a1deca320c4b",
-    "work/analysis/gallery-proofs-0.8.6.json": "a0c9a62b87f49f5bcdef379d55c6eaeaf371a9a74f1e86ac63cee1cc8cc06cc0",
-    "work/analysis/gallery-tools-0.8.6.json": "8e50381f6ff8f226e7617ece24c3d3e405218278148693bf71d5c187905ee544",
-    "work/analysis/tested-screens-0.8.6.json": "f76063b8e983646f6f48c691447568fb4ba6e6091ca715b2972223ec2f9bd22a",
-    "work/analysis/screens-native-0.8.6.json": "1f021c3a338d63eebd125e7f04d35fb785927112b97bc2b8b3492c1e92a4331b",
-    "work/analysis/screens-ready-coverage-0.8.6.json": "addd01e6498871d2e37dc06ac8f58cffe41c62b40883f619cfdd95383b4384e1",
-    "work/analysis/screens-ready-proofs-0.8.6.json": "8eb8394c0a58149be4aa1e5b26cea7d046beb580e3108adf94d31c1a44b5577e",
-    "work/analysis/screens-tools-0.8.6.json": "53e6dcd7963629a4b31e6e86c0e348e6770df3cee05a24f024e644799fc52abb"
+    "work/analysis/tested-reports-0.8.7.json": "ff425e259f1dd1e44aea5017d3afe859730f50ae4454cf550600e28cf8ac63ac",
+    "work/analysis/reports-native-0.8.7.json": "62f96b5ffdc6baa843bc74e4c44f3c963ee17e4d7075ae781fbb42856b8acd0c",
+    "work/analysis/reports-proofs-0.8.7.json": "bcc6432ddb4ef90321ce5ff2162f9dcba477518a55dcff711102bd72915b128a",
+    "work/analysis/gokuraku-native-0.8.7.json": "da97dc812aecb95692ea1284bd7bac889bdbdd35eab3208d137a38399bfd68fb",
+    "work/analysis/gokuraku-coverage-0.8.7.json": "d07b3a492a57062eb595493d192b7b8ac5c2af06b04cfd87d213612dedfb86ff",
+    "work/analysis/tested-gokuraku-0.8.7.json": "7e472f8a7fadcf997be414ecb6bf54bc8aeba7f5de8705fe35a7672d94489994",
+    "work/analysis/tested-flowers-0.8.7.json": "4b52c9ffc1a761b8ac2dcf8be52a2fec16f37470effb69d6482fc332d2304abe",
+    "work/analysis/flowers-native-0.8.7.json": "da2db6f54df61f29b239ea1a87491f8ff11c80ace738042c58aac7d6e9c15a3a",
+    "work/analysis/flowers-proofs-0.8.7.json": "70cc36d728933b2af3d72ee0c27f63d97212840e7a9ab3ff1c898d5b07d01654",
+    "work/analysis/flowers-public-tools-0.8.7.json": "bff10c88e7f23f706c900fcd2355e7021ccbff6cbff02989adc01eb89e8b65b4",
+    "work/analysis/flowers-final-audit-0.8.7.json": "af311f33f469b0861842cda4fd18d58f7324e1ecaf9235935f1f3eb780728314"
   },
   "hardware_tested": false,
   "full_playthrough_tested": false,
