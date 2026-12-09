@@ -238,3 +238,9 @@ docs/TEST_NOTES-0.8.8.txt continue to apply.
 ## Inherited release evidence
 
 Earlier tests and remaining limitations are retained in [v0.8.7 testing notes](https://github.com/retro-trans/Tengai-Makyou-II/blob/v0.8.7/docs/TESTING.md). Historical evidence is not a new playthrough or hardware validation.
+
+## Live public installation verification — 2026-12-09
+
+Live **Retro Trans Tools 0.5.28 Automatic** passed from the Japanese original and all eight earlier public English versions, **v0.8.0 through v0.8.7**. Fresh catalog and patch downloads produced the exact v0.8.8 ISO, recognized it as current, preserved inputs and rejected overwriting existing files. Latest, explicit version and Next version only routes were checked. [Automatic evidence](https://github.com/retro-trans/Tengai-Makyou-II/blob/main/docs/AUTOMATIC-0.8.8.json).
+
+The published **Windows v0.5.28 app** passed original **RVZ → Automatic → RVZ** with a fresh patch cache and live downloads. Independent extraction reproduced the complete v0.8.8 ISO hash. Installation was verified; game playback and physical hardware were not exercised. [RVZ evidence](https://github.com/retro-trans/Tengai-Makyou-II/blob/main/docs/RVZ-0.8.8.json) · [Catalog refresh](https://github.com/retro-trans/retro-trans-tools/actions/runs/48282122592).
