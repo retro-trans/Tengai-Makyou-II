@@ -1,5 +1,5 @@
 {
-  "version": "0.8.7",
+  "version": "0.8.8",
   "game_bytes_changed_for_release": false,
   "source": {
     "bytes": 1459978240,
@@ -9,29 +9,30 @@
   },
   "target": {
     "bytes": 1459978240,
-    "sha256": "a84514df0f5d10d9eb7e96373c0394ebd3d9d3c38bf60dd5d61e2f04f9658cb7"
+    "sha256": "b71d5d9c2e5b438a5482c988718efc663fd7b05ecffe5d9b0281b03be27f140f"
   },
   "upgrade_source": {
-    "version": "0.8.6",
+    "version": "0.8.7",
     "bytes": 1459978240,
-    "sha256": "05478cccc8a09ec692778a54167d42efe69c8d764066dd88dc2ee6ce9aa4c7a6"
+    "sha256": "a84514df0f5d10d9eb7e96373c0394ebd3d9d3c38bf60dd5d61e2f04f9658cb7"
   },
-  "DOL_sha256": "c1bdaeb8d3903c9aa801177a477c5f258a11d89596bf8d4f27117785774280c0",
-  "MAP_sha256": "b30522624bb2bf4c4ba8ed054c17fae2333a9331e85e36a768f211ad96fe91b0",
-  "tested_revision": "0.8.7-flowers",
-  "tested_build_plan": "work/build/0.8.7/flowers/current-plan.json",
+  "DOL_sha256": "20266e667ab8ca945b9ca234c045e6faa6d61d15380954a399da6a25dbcd807b",
+  "MAP_sha256": "296aa9430c10a7412a568c5f3a86df7b7030cc299fa53b4f5b4496bc3a2a83a8",
+  "tested_revision": "0.8.8-dialogue",
+  "tested_build_plan": "work/build/0.8.8/notice-denjiro/current-plan.json",
   "historical_evidence": {
-    "work/analysis/tested-reports-0.8.7.json": "ff425e259f1dd1e44aea5017d3afe859730f50ae4454cf550600e28cf8ac63ac",
-    "work/analysis/reports-native-0.8.7.json": "62f96b5ffdc6baa843bc74e4c44f3c963ee17e4d7075ae781fbb42856b8acd0c",
-    "work/analysis/reports-proofs-0.8.7.json": "bcc6432ddb4ef90321ce5ff2162f9dcba477518a55dcff711102bd72915b128a",
-    "work/analysis/gokuraku-native-0.8.7.json": "da97dc812aecb95692ea1284bd7bac889bdbdd35eab3208d137a38399bfd68fb",
-    "work/analysis/gokuraku-coverage-0.8.7.json": "d07b3a492a57062eb595493d192b7b8ac5c2af06b04cfd87d213612dedfb86ff",
-    "work/analysis/tested-gokuraku-0.8.7.json": "7e472f8a7fadcf997be414ecb6bf54bc8aeba7f5de8705fe35a7672d94489994",
-    "work/analysis/tested-flowers-0.8.7.json": "4b52c9ffc1a761b8ac2dcf8be52a2fec16f37470effb69d6482fc332d2304abe",
-    "work/analysis/flowers-native-0.8.7.json": "da2db6f54df61f29b239ea1a87491f8ff11c80ace738042c58aac7d6e9c15a3a",
-    "work/analysis/flowers-proofs-0.8.7.json": "70cc36d728933b2af3d72ee0c27f63d97212840e7a9ab3ff1c898d5b07d01654",
-    "work/analysis/flowers-public-tools-0.8.7.json": "bff10c88e7f23f706c900fcd2355e7021ccbff6cbff02989adc01eb89e8b65b4",
-    "work/analysis/flowers-final-audit-0.8.7.json": "af311f33f469b0861842cda4fd18d58f7324e1ecaf9235935f1f3eb780728314"
+    "work/analysis/tested-selection-0.8.8.json": "4e9cae5f3122975962a031f72954ac773d4500927738ba7da0f68cdae76c130c",
+    "work/analysis/selection-native-0.8.8.json": "3eb88e1a77882908684bee3536dc155357fa2ec4931fb88f6e196af0fe709f98",
+    "work/analysis/selection-source-census-0.8.8.json": "d7d606f5c6203233a485407c8fa96751649237ae817d26f46ac133508ea1a08a",
+    "work/analysis/selection-legacy-native-0.8.8.json": "ff313e50eca28dbb2a5c2d5455990ba1f6561faa9b57a0ec49db1fa1043064d7",
+    "work/analysis/selection-delivery-audit-0.8.8.json": "0014ede1ec0c4f51a66f992a4049910c53c602472a25d5d8acebb2d2255c54b8",
+    "work/analysis/selection-proofs-0.8.8.json": "170a317afb2b43b150917c83e05c00e297b18b3002217f46aeb4e403101a6f9e",
+    "work/analysis/tested-notice-denjiro-0.8.8.json": "f512707eca6185a0ff7266d32b2f6d0e3d1ed533bf35fd6d972c4c2282c47879",
+    "work/analysis/notice-denjiro-native-0.8.8.json": "ff396f1b48b4c96540f64e604758a438996c8291f6c2b28a14d227beb0eee17b",
+    "work/analysis/notice-denjiro-proofs-0.8.8.json": "69ed43796373ecb641ebe27bc4148dbcb540fb72a88d0d2cb3841ae6a3b92fa3",
+    "work/analysis/notice-denjiro-coverage-0.8.8.json": "93ec438013310f8a1440cd1144da24e40c886452f6b69406a6a69c368774c6af",
+    "work/analysis/notice-denjiro-tools-0.8.8.json": "c6dc9c2efd8ed378b813d7f4eb317e9ffc434035a851435894fd5cf77587f2a9",
+    "work/analysis/notice-denjiro-delivery-audit-0.8.8.json": "7ccbfb529bd474e98a9fb5b3ed289cb282e3e6987358ffafc08d5a1c7e974b8c"
   },
   "hardware_tested": false,
   "full_playthrough_tested": false,

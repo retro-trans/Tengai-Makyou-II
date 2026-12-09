@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.8.8 — 2026-12-09
+
+- Translate all three flower ingredient-selection stages, with the full five flower names and a wider native selector. Align the flower handover refusal with the normal dialogue margin.
+- Translate Paradise Tour / Hell Tour / Don't Ride and preserve the original minecart course choices.
+- Translate or extend five equipment refusals with complete current gear names and correct owner/recipient names; audit all 12 related curse, storage, sale, transfer and discard messages.
+- Correct four Denjiro dialogue entries to he/him after checking explicit source evidence and all related references. Preserve unrelated plural pronouns and established names.
+
+Hardware-sensitive changes and native verification limits are documented in docs/TESTING.md.
+
 ## 0.8.7 — 2026-12-07
 
 - Verify live Automatic from eight source versions and actual published Windows RVZ input/output.
