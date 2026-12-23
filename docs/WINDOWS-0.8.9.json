@@ -1,0 +1,61 @@
+{
+  "version": "0.8.9",
+  "checks": "passed",
+  "app_version": "0.5.29",
+  "mode": "live",
+  "actual_published_executable": true,
+  "executable_sha256": "eaf90f63175e9cb271002c3be1f38807a64a4ecd0b9eeac79360fc8385fae1f2",
+  "cases": [
+    {
+      "source": "original-ISO",
+      "source_sha256": "0f6840aebaa0cc5ed71ffbef6692037f6a3292d88ae8d338626f96b58bafe470",
+      "output_format": "iso",
+      "output_sha256": "0a8df08b1e72aa0590d559c08e61eb097f82dfbfd756dcfd7eaf13625893cfcd",
+      "expanded_ISO_sha256": "0a8df08b1e72aa0590d559c08e61eb097f82dfbfd756dcfd7eaf13625893cfcd",
+      "source_preserved": true,
+      "existing_output_refused": true,
+      "recognized_current": true,
+      "seconds": 30.83
+    },
+    {
+      "source": "0.8.8-ISO",
+      "source_sha256": "b71d5d9c2e5b438a5482c988718efc663fd7b05ecffe5d9b0281b03be27f140f",
+      "output_format": "iso",
+      "output_sha256": "0a8df08b1e72aa0590d559c08e61eb097f82dfbfd756dcfd7eaf13625893cfcd",
+      "expanded_ISO_sha256": "0a8df08b1e72aa0590d559c08e61eb097f82dfbfd756dcfd7eaf13625893cfcd",
+      "source_preserved": true,
+      "existing_output_refused": true,
+      "recognized_current": true,
+      "seconds": 44.86
+    },
+    {
+      "source": "original-RVZ",
+      "source_sha256": "4b3fabd94be99acf9edc85a1740de3ee2076956c8844faf8b7659e3b765fb4f6",
+      "output_format": "rvz",
+      "output_sha256": "20bb737be2634210e897865c58b0987b7c1c5e0fbc47b52fdab9c92a969bf55f",
+      "expanded_ISO_sha256": "0a8df08b1e72aa0590d559c08e61eb097f82dfbfd756dcfd7eaf13625893cfcd",
+      "source_preserved": true,
+      "existing_output_refused": true,
+      "recognized_current": true,
+      "seconds": 103.14
+    },
+    {
+      "source": "0.8.8-RVZ",
+      "source_sha256": "2f509d4acb5c797f9ec6a851bac45841d84622b587c239e81e9d698d1cbb43dd",
+      "output_format": "rvz",
+      "output_sha256": "20bb737be2634210e897865c58b0987b7c1c5e0fbc47b52fdab9c92a969bf55f",
+      "expanded_ISO_sha256": "0a8df08b1e72aa0590d559c08e61eb097f82dfbfd756dcfd7eaf13625893cfcd",
+      "source_preserved": true,
+      "existing_output_refused": true,
+      "recognized_current": true,
+      "seconds": 94.0
+    }
+  ],
+  "target_iso_sha256": "0a8df08b1e72aa0590d559c08e61eb097f82dfbfd756dcfd7eaf13625893cfcd",
+  "candidate_catalog_and_new_patches_preseeded": false,
+  "live_catalog_and_downloads": true,
+  "initially_empty_patch_cache": true,
+  "game_audio_used": false,
+  "game_emulator_launched": false,
+  "hardware_tested": false
+}
