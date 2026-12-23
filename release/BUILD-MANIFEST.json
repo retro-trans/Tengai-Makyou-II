@@ -2,12 +2,12 @@
   "game_id": "tengai-makyou-ii",
   "game_name": "Tengai Makyou II: Manji Maru",
   "platform": "GameCube",
-  "version": "0.8.8",
-  "source_commit": "dfba35b82312424d11f5ccf15d80fc21c9a75a45",
+  "version": "0.8.9",
+  "source_commit": "bbd6830bc9dd559519558da69186f7cca275ab41",
   "schema_version": 1,
   "patches": [
     {
-      "patch": "Tengai-Makyou-II-English-v0.8.8.xdelta",
+      "patch": "Tengai-Makyou-II-English-v0.8.9.xdelta",
       "edition": "japan",
       "language": "en",
       "source_version": "original",
@@ -15,24 +15,24 @@
       "target_format": "iso",
       "source_sha256": "0f6840aebaa0cc5ed71ffbef6692037f6a3292d88ae8d338626f96b58bafe470",
       "source_bytes": 1459978240,
-      "target_sha256": "b71d5d9c2e5b438a5482c988718efc663fd7b05ecffe5d9b0281b03be27f140f",
+      "target_sha256": "0a8df08b1e72aa0590d559c08e61eb097f82dfbfd756dcfd7eaf13625893cfcd",
       "target_bytes": 1459978240,
-      "patch_sha256": "15247392004df7fe8a493a1f3155b30f5984f487e917e679b95dd2fae657c439",
-      "patch_bytes": 2734599
+      "patch_sha256": "44a44a0cffcc4797046eb84066af199c80d6ed1a9f7d556d35e50fabfb2bdf07",
+      "patch_bytes": 2737345
     },
     {
-      "patch": "Tengai-Makyou-II-English-v0.8.7-to-v0.8.8.xdelta",
+      "patch": "Tengai-Makyou-II-English-v0.8.8-to-v0.8.9.xdelta",
       "edition": "japan",
       "language": "en",
-      "source_version": "0.8.7",
+      "source_version": "0.8.8",
       "source_format": "iso",
       "target_format": "iso",
-      "source_sha256": "a84514df0f5d10d9eb7e96373c0394ebd3d9d3c38bf60dd5d61e2f04f9658cb7",
+      "source_sha256": "b71d5d9c2e5b438a5482c988718efc663fd7b05ecffe5d9b0281b03be27f140f",
       "source_bytes": 1459978240,
-      "target_sha256": "b71d5d9c2e5b438a5482c988718efc663fd7b05ecffe5d9b0281b03be27f140f",
+      "target_sha256": "0a8df08b1e72aa0590d559c08e61eb097f82dfbfd756dcfd7eaf13625893cfcd",
       "target_bytes": 1459978240,
-      "patch_sha256": "0ead7ff6c32c9e8d26d52336abf4b40489a6c2c95869ca1e07c3610844508abf",
-      "patch_bytes": 9640
+      "patch_sha256": "6cf6dad164483fd36be3972797f95924c8e1c80c951a4ac2433150c8aee5e9d0",
+      "patch_bytes": 13134
     }
   ],
   "package_ids": [

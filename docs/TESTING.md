@@ -4,7 +4,7 @@ This promotes the exact tested 0.8.9 reports image without changing game bytes. 
 
 Physical GameCube play, memory-card IO, a full playthrough, natural access to the newly reported NPC/shop/battle/cutscene scenes and voice playback remain untested. HD font testing remains deferred. Native and Dolphin passes are not real-hardware validation. Full provenance, risks and inherited limits are in [TESTING.md](https://github.com/retro-trans/Tengai-Makyou-II/blob/main/docs/TESTING.md).
 
-Live public Automatic and packaged Windows RVZ checks will be recorded after publication. Candidate routes are verified before publication.
+Prepublication **Retro Trans Tools 0.5.29 Automatic** checks passed from the original and all nine earlier public English versions (v0.8.0–v0.8.8), including output hashes, recognition as current, source preservation and overwrite refusal. The actual published Windows v0.5.29 executable passed original and v0.8.8 **ISO → ISO** and **RVZ → RVZ**, with independent full ISO verification. These candidate tests use the staged catalog and verified new patch cache; they do not claim live public downloads of the unreleased assets. Live catalog and download checks follow publication.
 
 ## Reported-screen coverage
 
