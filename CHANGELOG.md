@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.8.9 — 2026-12-23
+
+- Translate Left Kabuki / Right Kabuki and all three dream-inn menus: Dream & Save, Dream Only, Save Only and Cancel. Preserve the original selection actions.
+- Correct six large gaps in timed dialogue and keep the New Year phrase together in all three inn fee messages. Preserve wording, voice IDs and pause controls.
+- Fix the commodity-shop money line during entry and transactions; improve table margins and fit prices through 32767 ryo.
+- Translate the small battle support-counter labels: Shiro, Spirit, Oni and Birds. Preserve the original counts, multiply signs and digits.
+- Make both title-menu blue backgrounds translucent so the character remains visible; retain solid text, borders and highlights.
+- Audit the reported cutscene Yes/No graphic: it is already English in the current asset. Movie data is unchanged. Cold boot the updated image to load current code and assets.
+
+Hardware-sensitive changes and validation limits are documented in docs/TESTING.md.
+
 ## 0.8.8 — 2026-12-09
 
 - Verify live Automatic from nine source versions and actual published Windows RVZ input/output.
